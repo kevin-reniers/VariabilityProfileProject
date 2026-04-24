@@ -1,0 +1,2 @@
+The code in this projectg was made for the CODEC project form the Lifespan Cognitive Dynamics lab, at the Donders Institute situated in the Medical Neuroscience department of the Radboud UMC. 
+This is an ongoing project. Currently, the project holds the model to estimate variability at three different timescales on a per-subject basis, and simulation code to generate simulated data for model testing. 
